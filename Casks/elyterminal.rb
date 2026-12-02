@@ -1,6 +1,6 @@
 cask "elyterminal" do
-  version "0.2.7"
-  sha256 "5243867ef8382aabe534b4545a387b4aef9b79be07dfe2135adb86923d9231a7"
+  version "0.2.8"
+  sha256 "12d3cca6276b8b2605826a4e7218b71a5f445104332c0ba168c804f6df08f6d3"
 
   url "https://github.com/ELY-Open-Source/ELYTerminal/releases/download/v#{version}/ELYTerminal-#{version}.dmg"
   name "ELYTerminal"
